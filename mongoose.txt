@@ -1,0 +1,10 @@
+Schema:defines the structure and rules for document in mongoDB collection.
+Model:is a compiled schema providing methods to interact with a collection.
+
+MONGOOSE METHODS:
+
+Create:create a new user
+delete:delete user
+delete many
+find
+find one:find one user
